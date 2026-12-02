@@ -20,6 +20,11 @@ This repository contains my B.Tech AI & ML Capstone Project work and practical d
 - JSON
 - HTML, CSS and JavaScript
 
+## My Documents
+
+- [Download My Resume](PORTFOLIO/Ashutosh_Yadav_Resume.pdf)
+- [View Learning Roadmap](PORTFOLIO/Learning_Roadmap.pdf)
+
 ## Author
 **Ashutosh Yadav**
 
