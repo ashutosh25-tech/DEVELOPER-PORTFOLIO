@@ -1,0 +1,29 @@
+
+# Developer Portfolio
+
+## About
+This repository contains my B.Tech AI & ML Capstone Project work and practical development tasks.
+
+## Project Structure
+
+- **API:** Python API request and JSON response.
+- **Linux:** Linux commands and system information.
+- **Portfolio:** Resume and learning roadmap.
+- **Screenshots:** Project screenshots and execution proof.
+- **ShellScripts:** Bash automation scripts.
+
+## Technologies Used
+- Python
+- Linux
+- Bash Scripting
+- Git & GitHub
+- JSON
+- HTML, CSS and JavaScript
+
+## Author
+**Ashutosh Yadav**
+
+B.Tech Artificial Intelligence & Machine Learning  
+K.R. Mangalam University
+
+GitHub: https://github.com/ashutosh25-tech

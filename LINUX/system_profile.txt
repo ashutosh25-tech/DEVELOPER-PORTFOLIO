@@ -1,0 +1,29 @@
+LINUX SYSTEM PROFILE
+====================
+
+1. Current User:
+Command: whoami
+
+2. Current Directory:
+Command: pwd
+
+3. Date and Time:
+Command: date
+
+4. System Information:
+Command: uname -a
+
+5. Hostname:
+Command: hostname
+
+6. Files and Directories:
+Command: ls -la
+
+7. Disk Usage:
+Command: df -h
+
+8. Memory Information:
+Command: free -h
+
+9. System Uptime:
+Command: uptime

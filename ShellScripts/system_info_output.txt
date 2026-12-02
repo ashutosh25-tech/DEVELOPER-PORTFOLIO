@@ -1,0 +1,30 @@
+============================
+     SYSTEM INFORMATION
+============================
+Username:
+ashutosh-yadav
+Hostname:
+ashutosh-yadav-VMware-Virtual-Platform
+Current Date:
+Wed Dec  2 09:12:37 PM IST 2026
+Current Directory:
+/home/ashutosh-yadav/DeveloperPortfolio/ShellScripts
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           671M  2.6M  668M   1% /run
+/dev/sda2        49G   13G   35G  27% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.7G  8.0K  1.7G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           336M   76K  335M   1% /run/user/1000
+/dev/sr1        6.1G  6.1G     0 100% /run/media/ashutosh-yadav/Ubuntu 26.04.1 LTS amd64
+/dev/sr0        110M  110M     0 100% /run/media/ashutosh-yadav/CDROM
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.5Gi       436Mi        20Mi       1.6Gi       1.7Gi
+Swap:          3.8Gi          0B       3.8Gi
+System Uptime:
+ 21:12:37 up 8 min,  1 user,  load average: 0.75, 1.12, 0.86
+============================
+ Script Executed Successfully

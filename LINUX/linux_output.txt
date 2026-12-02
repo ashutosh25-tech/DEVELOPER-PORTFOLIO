@@ -1,0 +1,26 @@
+LINUX SYSTEM PROFILE
+====================
+ashutosh-yadav
+/home/ashutosh-yadav/DeveloperPortfolio/Linux
+Wed Dec  2 08:46:42 PM IST 2026
+Linux ashutosh-yadav-VMware-Virtual-Platform 7.0.0-43-generic #43-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:25:25 UTC 2026 x86_64 GNU/Linux
+ashutosh-yadav-VMware-Virtual-Platform
+total 16
+drwxrwxr-x 2 ashutosh-yadav ashutosh-yadav 4096 Dec  2 20:46 .
+drwxrwxr-x 3 ashutosh-yadav ashutosh-yadav 4096 Dec  2 20:45 ..
+-rw-rw-r-- 1 ashutosh-yadav ashutosh-yadav  313 Dec  2 20:46 linux_output.txt
+-rw-rw-r-- 1 ashutosh-yadav ashutosh-yadav  369 Dec  2 20:46 system_profile.txt
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           671M  2.6M  668M   1% /run
+/dev/sda2        49G   13G   35G  27% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.7G  8.0K  1.7G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           336M   92K  335M   1% /run/user/1000
+/dev/sr0        110M  110M     0 100% /run/media/ashutosh-yadav/CDROM
+/dev/sr1        6.1G  6.1G     0 100% /run/media/ashutosh-yadav/Ubuntu 26.04.1 LTS amd64
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.3Gi       698Mi        17Mi       1.5Gi       2.0Gi
+Swap:          3.8Gi          0B       3.8Gi
+ 20:46:43 up 18 min,  1 user,  load average: 0.77, 1.18, 0.95
