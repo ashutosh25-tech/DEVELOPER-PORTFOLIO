@@ -27,3 +27,16 @@ B.Tech Artificial Intelligence & Machine Learning
 K.R. Mangalam University
 
 GitHub: https://github.com/ashutosh25-tech
+
+## Project Screenshots
+
+The following screenshots show the execution and working of different modules of this project.
+
+### 1. API Module
+![API Screenshot](SCREENSHOTS/api.png)
+
+### 2. Linux Commands
+![Linux Screenshot](SCREENSHOTS/linux.png)
+
+### 3. Shell Scripting
+![Shell Script Screenshot](SCREENSHOTS/shellscript.png)
